@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvPromoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Super Saver 499"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvPromoDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Get extra 2GB for weekends"
+            android:layout_marginTop="6dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/btnPromoAction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Know More"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
